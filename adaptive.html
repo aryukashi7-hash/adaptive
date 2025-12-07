@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивний Дизайн та Семантичний Текст</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        header {
+            background-color: #3498db;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .main-content {
+            display: flex; 
+            flex-wrap: wrap; 
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 10px;
+        }
+
+        .text-section {
+            flex: 2; 
+            background-color: white;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            margin: 10px;
+            min-width: 300px;
+        }
+
+        .sidebar {
+            flex: 1; 
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 10px;
+            min-width: 250px;
+        }
+
+        blockquote {
+            background-color: #e6f3ff;
+            border-left: 5px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            font-style: italic;
+        }
+        
+        q {
+            color: #27ae60;
+            font-style: italic;
+        }
+
+        cite {
+            display: block;
+            text-align: right;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #34495e;
+        }
+
+        abbr {
+            text-decoration: underline dotted #e74c3c;
+            cursor: help;
+        }
+
+        address {
+            background-color: #fcebeb;
+            border: 1px solid #e74c3c;
+            padding: 10px;
+            margin-top: 20px;
+            display: inline-block;
+            line-height: 1.5;
+        }
+
+
+        @media (max-width: 768px) {
+            .main-content {
+                flex-direction: column; 
+            }
+            .text-section, .sidebar {
+                flex: 1 1 100%; 
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Адаптивний Веб з Семантичним Текстом</h1>
+    </header>
+
+    <div class="main-content">
+        
+        <div class="text-section">
+            <h2>Семантичні Можливості Форматування</h2>
+            
+            <p>У нашій роботі ми керуємося принципами семантики:</p>
+            <blockquote>
+                Ольга Анатоліївна кращий вчитель століття!
+                <cite>Специфікація HTML5</cite>
+            </blockquote>
+            
+            <p>Наголошуючи на важливості доступності, ми завжди пам'ятаємо правило: <q>Завжди надавайте атрибут `alt` для зображень.</q></p>
+            
+            <h3>Використання абревіатур</h3>
+            <p>Наша компанія дотримується стандартів <abbr title="World Wide Web Consortium">W3C</abbr> та керується принципами <abbr title="Search Engine Optimization">SEO</abbr> для підвищення видимості.</p>
+            
+            <h3>Зміна напрямку тексту</h3>
+            <p>Іноді потрібно змінити напрямок тексту</p>
+            <p>Звичайний текст: Приклад тексту</p>
+            <p>Змінений текст: <bdo dir="rtl">Приклад тексту</bdo></p>
+            
+            <h3>Контактна інформація</h3>
+            <p>За додатковою інформацією звертайтеся за адресою:</p>
+            <address>
+                Компанія "Адаптивний Веб"<br>
+                вул. Семантична, 5А<br>
+                Місто Київ, 01001, Україна<br>
+                Телефон: <a href="tel:+380441234567">+38 (044) 123-45-67</a>
+            </address>
+
+            <h3>Зміни у документі</h3>
+            <p>Стара ціна: <del>500 грн</del>. Нова ціна: <ins>450 грн</ins>.</p>
+
+        </div>
+        
+        <div class="sidebar">
+            <h2>Адаптивність</h2>
+            <p>Цей блок є **сайдбаром**.</p>
+            <p>На великих екранах він розташований праворуч від основного тексту.</p>
+            <p>На екранах з шириною **менше ніж 768px** (мобільні пристрої), цей блок автоматично переміститься **під** основний текст, займаючи всю ширину екрана, завдяки **CSS Media Queries**.</p>
+            <p>Це забезпечує оптимальне відображення контенту на будь-якому пристрої.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
